@@ -1,0 +1,19 @@
+# 실행 결과물 — 로컬에만 둔다
+*.csv
+bert_model/
+*.pkl
+*.pt
+
+# 차트 PNG (step1 EDA 차트는 이미 커밋됨, 이후 생성분 제외)
+# 필요한 차트는 git add -f로 개별 추가
+step1b_*.png
+step2_*.png
+step3_*.png
+step4_*.png
+step5_*.png
+step6_*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
